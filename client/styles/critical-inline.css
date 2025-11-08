@@ -1,0 +1,46 @@
+/* Critical CSS - Only above-the-fold styles */
+/* Inlined in HTML head for instant rendering */
+
+/* Essential base styles */
+*,*::before,*::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}
+*::before,*::after{--tw-content:''}
+html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal}
+body{margin:0;line-height:inherit;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+
+/* Critical color variables only */
+:root{
+  --background:0 0% 100%;
+  --foreground:222.2 84% 4.9%;
+  --primary:225 45% 47%;
+  --primary-foreground:0 0% 100%;
+  --border:214.3 31.8% 91.4%;
+}
+
+/* Hero section critical styles */
+.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}
+.from-brand-400{--tw-gradient-from:#96aed7 var(--tw-gradient-to, rgb(150 174 215 / 0));--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}
+.via-brand-500{--tw-gradient-to:rgb(65 90 169 / 0);--tw-gradient-stops:var(--tw-gradient-from),#415aa9,var(--tw-gradient-to)}
+.to-cyber-500{--tw-gradient-to:#324976}
+
+/* Essential layout */
+.min-h-screen{min-height:100vh}
+.pt-20{padding-top:5rem}
+.pb-12{padding-bottom:3rem}
+.relative{position:relative}
+.absolute{position:absolute}
+.inset-0{inset:0px}
+.z-30{z-index:30}
+
+/* Typography critical */
+.text-white{color:rgb(255 255 255)}
+.text-4xl{font-size:2.25rem;line-height:2.5rem}
+.font-bold{font-weight:700}
+.leading-tight{line-height:1.25}
+
+/* Essential animations */
+@keyframes spin{to{transform:rotate(360deg)}}
+.animate-spin{animation:spin 1s linear infinite}
+
+/* Skip navigation accessibility */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}
+.focus\:not-sr-only:focus{position:static;width:auto;height:auto;padding:0;margin:0;overflow:visible;clip:auto;white-space:normal}
